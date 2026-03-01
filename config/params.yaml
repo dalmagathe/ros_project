@@ -1,0 +1,12 @@
+motion_node:
+  ros__parameters:
+    speed: 0.5
+
+patrol_controller:
+  ros__parameters:
+    tolerance: 0.2
+
+waypoint_publisher:
+  ros__parameters:
+    command_x: 0.0
+    command_y: 0.0
